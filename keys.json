@@ -1,0 +1,15 @@
+{
+    "status": true,
+    "keys": [
+        {
+            "key": "GENTA-2026-PREMIUM-001",
+            "name": "Owner",
+            "expired": "2026-12-31"
+        },
+        {
+            "key": "USER-TEST-7DAYS",
+            "name": "Test User",
+            "expired": "2026-08-08"
+        }
+    ]
+}
